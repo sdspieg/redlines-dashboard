@@ -1,10 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T03:08:09Z",
+  "as_of_utc": "2027-01-02T03:05:13Z",
   "totals": {
     "fresh": 12,
-    "lagging": 4,
+    "stale": 3,
     "very_stale": 7,
-    "stale": 2,
+    "lagging": 3,
     "manual": 1
   },
   "rows": [
@@ -12,8 +12,8 @@
       "dataset": "Personnel daily (Ukraine MOD)",
       "schema_table": "equipment_losses.personnel_daily",
       "category": "equipment_losses",
-      "latest_date": "2026-12-30",
-      "rows": 1770,
+      "latest_date": "2026-12-31",
+      "rows": 1771,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
       "days_behind": 2,
@@ -24,8 +24,8 @@
       "dataset": "Equipment daily (Ukraine MOD)",
       "schema_table": "equipment_losses.equipment_daily",
       "category": "equipment_losses",
-      "latest_date": "2026-12-30",
-      "rows": 1770,
+      "latest_date": "2026-12-31",
+      "rows": 1771,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
       "days_behind": 2,
@@ -36,8 +36,8 @@
       "dataset": "ACLED events",
       "schema_table": "conflict_events.acled_events",
       "category": "conflict_events",
-      "latest_date": "2025-12-31",
-      "rows": 571652,
+      "latest_date": "2026-01-01",
+      "rows": 572353,
       "expected_cadence": "daily",
       "expected_max_lag_days": 400,
       "days_behind": 366,
@@ -52,8 +52,8 @@
       "rows": 613778,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
-      "days_behind": 4,
-      "status": "lagging",
+      "days_behind": 5,
+      "status": "stale",
       "note": "GitHub ZIP refresh"
     },
     {
@@ -64,7 +64,7 @@
       "rows": 57422616,
       "expected_cadence": "daily",
       "expected_max_lag_days": 7,
-      "days_behind": 4,
+      "days_behind": 5,
       "status": "fresh",
       "note": "Daily territorial control snapshots"
     },
@@ -76,7 +76,7 @@
       "rows": 3436801,
       "expected_cadence": "daily",
       "expected_max_lag_days": 14,
-      "days_behind": 214,
+      "days_behind": 215,
       "status": "very_stale",
       "note": "Stale >15mo as of 2026-05 \u2014 needs investigation"
     },
@@ -88,7 +88,7 @@
       "rows": 2514,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 60,
-      "days_behind": 541,
+      "days_behind": 542,
       "status": "very_stale",
       "note": "Bellingcat civilian-harm dataset"
     },
@@ -96,11 +96,11 @@
       "dataset": "Missile attacks",
       "schema_table": "aerial_assaults.missile_attacks",
       "category": "aerial_assaults",
-      "latest_date": "2026-12-25",
-      "rows": 4513,
+      "latest_date": "2026-12-30",
+      "rows": 4531,
       "expected_cadence": "daily",
       "expected_max_lag_days": 7,
-      "days_behind": 7,
+      "days_behind": 3,
       "status": "fresh",
       "note": "Kaggle-backed; truncate+insert"
     },
@@ -108,8 +108,8 @@
       "dataset": "GDELT events",
       "schema_table": "global_events.gdelt_events",
       "category": "global_events",
-      "latest_date": "2026-12-30",
-      "rows": 381677,
+      "latest_date": "2026-12-31",
+      "rows": 381722,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
       "days_behind": 2,
@@ -120,8 +120,8 @@
       "dataset": "GDELT GKG coercive quotations",
       "schema_table": "global_events.gdelt_gkg_coercive_quotations",
       "category": "global_events",
-      "latest_date": "2026-12-30",
-      "rows": 427646,
+      "latest_date": "2026-12-31",
+      "rows": 427739,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
       "days_behind": 2,
@@ -136,7 +136,7 @@
       "rows": 10516,
       "expected_cadence": "daily",
       "expected_max_lag_days": 2,
-      "days_behind": 3,
+      "days_behind": 4,
       "status": "lagging",
       "note": "GKG quotations corpus (red-line subset)"
     },
@@ -148,7 +148,7 @@
       "rows": 260,
       "expected_cadence": "weekly",
       "expected_max_lag_days": 8,
-      "days_behind": 4,
+      "days_behind": 5,
       "status": "fresh",
       "note": "Recomputed Monday 08:00 UTC from coercive quotes"
     },
@@ -156,11 +156,11 @@
       "dataset": "CREA Russia fossil exports",
       "schema_table": "economic_data.crea_russia_fossil",
       "category": "economic_data",
-      "latest_date": "2026-12-29",
-      "rows": 13400,
+      "latest_date": "2026-12-31",
+      "rows": 13412,
       "expected_cadence": "daily",
       "expected_max_lag_days": 7,
-      "days_behind": 3,
+      "days_behind": 2,
       "status": "fresh",
       "note": "CREA incremental API"
     },
@@ -172,7 +172,7 @@
       "rows": 5239,
       "expected_cadence": "quarterly",
       "expected_max_lag_days": 120,
-      "days_behind": 427,
+      "days_behind": 428,
       "status": "stale",
       "note": "Kiel publishes quarterly"
     },
@@ -184,7 +184,7 @@
       "rows": 1891,
       "expected_cadence": "manual",
       "expected_max_lag_days": null,
-      "days_behind": 331,
+      "days_behind": 332,
       "status": "manual",
       "note": "Cloudflare blocks VPS \u2014 must be refreshed manually"
     },
@@ -196,7 +196,7 @@
       "rows": 69818,
       "expected_cadence": "daily",
       "expected_max_lag_days": 30,
-      "days_behind": 341,
+      "days_behind": 342,
       "status": "very_stale",
       "note": "Sanctions targets list"
     },
@@ -208,7 +208,7 @@
       "rows": 8329,
       "expected_cadence": "annual",
       "expected_max_lag_days": 540,
-      "days_behind": 731,
+      "days_behind": 732,
       "status": "lagging",
       "note": "Annual release ~April each year"
     },
@@ -220,7 +220,7 @@
       "rows": 1532,
       "expected_cadence": "annual",
       "expected_max_lag_days": 540,
-      "days_behind": 366,
+      "days_behind": 367,
       "status": "fresh",
       "note": "Annual release"
     },
@@ -232,7 +232,7 @@
       "rows": 1562,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 60,
-      "days_behind": 93,
+      "days_behind": 94,
       "status": "lagging",
       "note": "HAPI internally-displaced persons"
     },
@@ -244,7 +244,7 @@
       "rows": 48516,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 90,
-      "days_behind": 366,
+      "days_behind": 367,
       "status": "stale",
       "note": "HAPI refugees outflow"
     },
@@ -256,7 +256,7 @@
       "rows": 45036,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 60,
-      "days_behind": 1,
+      "days_behind": 2,
       "status": "fresh",
       "note": "HAPI conflict events"
     },
@@ -268,7 +268,7 @@
       "rows": 2945,
       "expected_cadence": "annual",
       "expected_max_lag_days": 540,
-      "days_behind": 366,
+      "days_behind": 367,
       "status": "fresh",
       "note": "Annual UNHCR release"
     },
@@ -280,7 +280,7 @@
       "rows": 71,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 60,
-      "days_behind": 1948,
+      "days_behind": 1949,
       "status": "very_stale",
       "note": "Known long-broken \u2014 has not updated since 2021"
     },
@@ -292,7 +292,7 @@
       "rows": 596,
       "expected_cadence": "monthly",
       "expected_max_lag_days": 60,
-      "days_behind": 306,
+      "days_behind": 307,
       "status": "very_stale",
       "note": "DeepState UA polygons"
     },
@@ -304,7 +304,7 @@
       "rows": 2081,
       "expected_cadence": "daily",
       "expected_max_lag_days": 7,
-      "days_behind": 157,
+      "days_behind": 158,
       "status": "very_stale",
       "note": "Confirmed RRLS statements (matview)"
     },
@@ -316,7 +316,7 @@
       "rows": 370,
       "expected_cadence": "daily",
       "expected_max_lag_days": 7,
-      "days_behind": 159,
+      "days_behind": 160,
       "status": "very_stale",
       "note": "Confirmed NTS statements (matview)"
     }
